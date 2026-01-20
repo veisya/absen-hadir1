@@ -1,0 +1,20 @@
+# --- Python & Django ---
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+.env
+
+# --- Database ---
+# Kalau mau database lokal TIDAK ikut naik (mulai dari nol di server), aktifkan baris ini:
+# db.sqlite3
+
+# --- Node.js & React ---
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# --- System ---
+.DS_Store
+Thumbs.db
